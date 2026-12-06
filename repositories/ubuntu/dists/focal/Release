@@ -5,22 +5,22 @@ Codename: focal
 Components: main testing
 Architectures: all amd64
 Description: Vega Strike Official Packages for Ubuntu (focal)
-Date: Wed, 25 Nov 2026 22:34:59 UTC
+Date: Sun, 06 Dec 2026 09:51:30 UTC
 MD5Sum:
  237389794b6b763618b80abfddad6637 2386 main/binary-amd64/Packages
- 1affb8846f26801607bd376555445d22 633 main/binary-amd64/Packages.gz
+ ff385b0d5f1679f6e69b777cfeed39c0 633 main/binary-amd64/Packages.gz
  7d9d28fc0ff62b146271e01f29ad5597 3689 main/binary-all/Packages
- e5212446494471971b87288417d21d67 791 main/binary-all/Packages.gz
+ 2d7b4e42d7ca3d79f896948b3500a687 792 main/binary-all/Packages.gz
  59f9fb3c49b963b804b5c12cf941a888 22241 testing/binary-amd64/Packages
- 0668f77e25d307f6b728051dc48c7bc7 2518 testing/binary-amd64/Packages.gz
+ 78478eebc2e5d45c50cef2d21adae96a 2565 testing/binary-amd64/Packages.gz
  2c3d18cc854e5283a5950cdb4d61d4af 21348 testing/binary-all/Packages
- 9b79dd14a52952a7875c40c7f530d329 2647 testing/binary-all/Packages.gz
+ dfb987df720c03a6efeebccbf9ef3746 2698 testing/binary-all/Packages.gz
 SHA256:
  baf30333bc34a5328db664c74138047cb4bc987a120dbdd0763ef8edb668d5f1 2386 main/binary-amd64/Packages
- 92ad0aeb9270aedb228449a48965e41759cbf452fcdf70fa875d8958cfd1f052 633 main/binary-amd64/Packages.gz
+ cbd816bd2c1bb035aad6120dfdd93a3a665f3cc27e69bb9886b04f7f370955f6 633 main/binary-amd64/Packages.gz
  da87989e21f5c1ecc93889ca3d4985bf9f982ca5348ea90bb320fe9078ea68c7 3689 main/binary-all/Packages
- 1d3d7f8102359b3ab87344fd50889252bf3f7626453c2c7e5dd06593c4b12318 791 main/binary-all/Packages.gz
+ 02b4eadff6368d13c86dfa2970aa230ed494d9982e84495ba3e0fedb86dbb0d5 792 main/binary-all/Packages.gz
  df1619841fd842f9dc246d407a3d8488145ddf632b1d719fca8224f5a15f970e 22241 testing/binary-amd64/Packages
- 3286468cc2be211ebbc12399aed6f248dfff5224426a795ed123e7e97f51dcfd 2518 testing/binary-amd64/Packages.gz
+ 8f994d03f174b06a328cb62ffcc4c075177dfb0fa01e4a2725f5f7212f84a874 2565 testing/binary-amd64/Packages.gz
  74c0ae95adc8a21f11562204d6181e0870e88eea069fcef3fee585eae552dbf0 21348 testing/binary-all/Packages
- d9e3e3873815d73bc013fd358d3b1cbef1305331dff2bf62bfdf4f2b6c0eae1d 2647 testing/binary-all/Packages.gz
+ d4033d3676d1ede357e4df3e5f1bc5af873f00a9de2e29e83a962a4e7cbcc78d 2698 testing/binary-all/Packages.gz

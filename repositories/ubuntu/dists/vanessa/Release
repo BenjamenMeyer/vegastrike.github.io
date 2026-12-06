@@ -5,22 +5,22 @@ Codename: vanessa
 Components: main testing
 Architectures: all amd64
 Description: Vega Strike Official Packages for Ubuntu (vanessa)
-Date: Wed, 25 Nov 2026 22:34:59 UTC
+Date: Sun, 06 Dec 2026 09:51:30 UTC
 MD5Sum:
  f8d65187066e2d23707734f9ad03bd03 1197 main/binary-amd64/Packages
- 2b96a0ce6228baa93a25198f92960f82 507 main/binary-amd64/Packages.gz
+ dbe3122b579ca5a9fa1b5bab135b2c90 507 main/binary-amd64/Packages.gz
  7d9d28fc0ff62b146271e01f29ad5597 3689 main/binary-all/Packages
- e5212446494471971b87288417d21d67 791 main/binary-all/Packages.gz
+ 2d7b4e42d7ca3d79f896948b3500a687 792 main/binary-all/Packages.gz
  80f4a34b295d429c41b4088700108f98 11782 testing/binary-amd64/Packages
- d9d13f4078519c0dc1d62fbf0b6646f1 1517 testing/binary-amd64/Packages.gz
+ 84402c750294163f9da76a84987fcc00 1554 testing/binary-amd64/Packages.gz
  2c3d18cc854e5283a5950cdb4d61d4af 21348 testing/binary-all/Packages
- 9b79dd14a52952a7875c40c7f530d329 2647 testing/binary-all/Packages.gz
+ dfb987df720c03a6efeebccbf9ef3746 2698 testing/binary-all/Packages.gz
 SHA256:
  d8b87b49c34ef8d032f3cecce6c83cb179690a2d0fd9008fbd374bc8c49f6360 1197 main/binary-amd64/Packages
- 8db46f91588a472d4e977f9afb1988f6c3d64612d1198705a545ec9a0ffbd2cb 507 main/binary-amd64/Packages.gz
+ dd3b27191d133dd65307dd45c38fadd2205e62fb5a342d7fc7adc1e14474a1fa 507 main/binary-amd64/Packages.gz
  da87989e21f5c1ecc93889ca3d4985bf9f982ca5348ea90bb320fe9078ea68c7 3689 main/binary-all/Packages
- 1d3d7f8102359b3ab87344fd50889252bf3f7626453c2c7e5dd06593c4b12318 791 main/binary-all/Packages.gz
+ 02b4eadff6368d13c86dfa2970aa230ed494d9982e84495ba3e0fedb86dbb0d5 792 main/binary-all/Packages.gz
  a391883dba8a07edeaa1fb2ec1cdf01cb095166b025e8c8621eceecf9a8c26de 11782 testing/binary-amd64/Packages
- 7b34aaf6e8ef2aaa23b45f41d45016a5e5cdca843eea7ba37bb4346c18f44f3e 1517 testing/binary-amd64/Packages.gz
+ e5812bf61cd0b5bd1b881bf93265e6afd1c9db4554bf41ad9057a66402879ad5 1554 testing/binary-amd64/Packages.gz
  74c0ae95adc8a21f11562204d6181e0870e88eea069fcef3fee585eae552dbf0 21348 testing/binary-all/Packages
- d9e3e3873815d73bc013fd358d3b1cbef1305331dff2bf62bfdf4f2b6c0eae1d 2647 testing/binary-all/Packages.gz
+ d4033d3676d1ede357e4df3e5f1bc5af873f00a9de2e29e83a962a4e7cbcc78d 2698 testing/binary-all/Packages.gz
